@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Sreenith K</h1>
 <p align="center">
-  <b>Data Analyst | Power BI • Microsoft Fabric • SQL • Excel • Python • MongoDB</b>
+  <b>Data Analyst | Power BI • Microsoft Fabric • SQL • Excel • Looker Studio • Python • Pandas • NumPy • MongoDB</b>
 </p>
 
 ---
@@ -11,7 +11,8 @@
   <img src="powerbi.svg" width="48" height="48" alt="Power BI" />&nbsp;
   <img src="fabric.svg" width="48" height="48" alt="Microsoft Fabric" />&nbsp;
   <img src="excel.svg" width="48" height="48" alt="Excel" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql,py,mongodb,git,github" alt="MySQL, Python, MongoDB, Git, GitHub" />
+  <img src="lookerstudio.svg" width="48" height="48" alt="Looker Studio" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql,py,pandas,numpy,mongodb,git,github" alt="MySQL, Python, Pandas, NumPy, MongoDB, Git, GitHub" />
 </p>
 
 <br/>
@@ -21,9 +22,10 @@
   <img src="https://img.shields.io/badge/MICROSOFT%20FABRIC-117865?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQwIDIwIDIwMCAyMjAiPjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM5QkYwQzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyRkJGODYiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0NkNCOTMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxQTlBNkMiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImMiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxRkEwNzAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwQjVFNDIiLz48L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM%2BPHBhdGggZD0iTTY2IDIxNCBRNjQgMjI2IDc4IDIyOCBROTIgMjI4IDk0IDIxNCBMMTAwIDg0IFExMDAgNjIgMTIyIDU4IEw5OCA1OCBRNzAgNjAgNjggOTAgWiIgZmlsbD0idXJsKCNjKSIvPgo8cGF0aCBkPSJNNjggOTAgUTcwIDYwIDk4IDU4IEwyMDYgNDQgUTIyMiA0MiAyMjAgNTggTDIxNiA4NCBRMjE0IDk2IDIwMCA5OCBMMTEyIDEwOCBROTYgMTEwIDkyIDEyNiBMODggMjE0IFE4NiAyMjggNzYgMjI4IFE2NCAyMjYgNjYgMjE0IFoiIGZpbGw9InVybCgjYykiLz4KPHBhdGggZD0iTTk4IDU4IEwyMDYgNDQgUTIyMiA0MiAyMjAgNTggTDIxNiA4NCBRMjE0IDk2IDIwMCA5OCBMOTIgMTEwIFE4OCA4MCA5OCA1OCBaIiBmaWxsPSJ1cmwoI2EpIi8%2BCjxwYXRoIGQ9Ik05MiAxMTAgTDE3NiAxMDIgUTE5MiAxMDAgMTkwIDExNiBMMTg3IDEzNCBRMTg1IDE0NiAxNzIgMTQ4IEw5MCAxNTYgWiIgZmlsbD0idXJsKCNiKSIvPjwvc3ZnPg%3D%3D" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOOKER%20STUDIO-4285F4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjUwIDI1IDE3MCAyMTAiPjxjaXJjbGUgY3g9IjEzMiIgY3k9IjE3MCIgcj0iNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzQyODVGNCIgc3Ryb2tlLXdpZHRoPSIyNiIvPgo8cGF0aCBkPSJNMTAyLjMgNzkuNyBBMjMgMjMgMCAwIDEgOTMuOSAxMTcuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkJCQzA0IiBzdHJva2Utd2lkdGg9IjE1Ii8%2BCjxwYXRoIGQ9Ik05My45IDExNy42IEEyMyAyMyAwIDEgMSAxMDIuMyA3OS43IiBmaWxsPSJub25lIiBzdHJva2U9IiNFQTQzMzUiIHN0cm9rZS13aWR0aD0iMTUiLz4KPGNpcmNsZSBjeD0iMTUwIiBjeT0iNDgiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNEE4NTMiIHN0cm9rZS13aWR0aD0iOSIvPgo8bGluZSB4MT0iMTE4IiB5MT0iMTIyIiB4Mj0iMTQyIiB5Mj0iNjIiIHN0cm9rZT0iIzQyODVGNCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4%3D" />
   <br/>
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
-
-
