@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sreenith K</h1>
+<h1 align="center">Hi, I'm Sreenith K</h1>
 <p align="center">
   <b>Data Analyst | Power BI • Microsoft Fabric • SQL • Python • MongoDB</b>
 </p>
