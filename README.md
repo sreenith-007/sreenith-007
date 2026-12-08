@@ -26,18 +26,4 @@
   <img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
----
 
-## 🚀 About Me
-
-- 📊 I build dashboards and data models that turn raw data into decisions
-- 💬 Ask me about: **Power BI, Fabric, SQL, Excel, Python, MongoDB**
-- 📫 Reach me at: **sreenithk172@gmail.com**
-
----
-
-## 🤝 Connect
-
-<p align="center">
-  <a href="mailto:sreenithk172@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
