@@ -1,4 +1,7 @@
-<h1 align="center">Hi, I'm Sreenith K</h1>
+<h3 align="center">Hi, I'm</h3>
+<p align="center">
+  <img src="name.svg" width="720" alt="Sreenith K" />
+</p>
 <p align="center">
   <b>Data Analyst | Power BI • Microsoft Fabric • SQL • Excel • Looker Studio • Python • Pandas • NumPy • MongoDB</b>
 </p>
@@ -33,3 +36,7 @@
   <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
+
+
+
+
