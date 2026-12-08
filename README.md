@@ -12,7 +12,10 @@
   <img src="fabric.svg" width="48" height="48" alt="Microsoft Fabric" />&nbsp;
   <img src="excel.svg" width="48" height="48" alt="Excel" />&nbsp;
   <img src="lookerstudio.svg" width="48" height="48" alt="Looker Studio" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql,py,pandas,numpy,mongodb,git,github" alt="MySQL, Python, Pandas, NumPy, MongoDB, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=mysql,py" alt="MySQL, Python" />&nbsp;
+  <img src="pandas.svg" width="48" height="48" alt="Pandas" />&nbsp;
+  <img src="numpy.svg" width="48" height="48" alt="NumPy" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb,git,github" alt="MongoDB, Git, GitHub" />
 </p>
 
 <br/>
